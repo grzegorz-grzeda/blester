@@ -3,20 +3,18 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "blester"
+name = "g2labs-blester"
 version = "0.1.0"
 description = "BLE scanner daemon that publishes findings to an MQTT topic"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Grzegorz Grzęda", email = "grzegorz.grzeda@g2labs.pl" }]
 requires-python = ">=3.9"
-dependencies = [
-    "bleak>=0.21",
-    "paho-mqtt>=1.6",
-]
+dependencies = ["bleak>=0.21", "paho-mqtt>=1.6"]
 
 [project.urls]
-Homepage = "https://github.com/grzegorzgrzeda/blester"
+Homepage = "https://github.com/grzegorz-grzeda/g2labs-blester"
+Issues = "https://github.com/grzegorz-grzeda/g2labs-blester/issues"
 
 [project.scripts]
 blester = "blester.__main__:main"

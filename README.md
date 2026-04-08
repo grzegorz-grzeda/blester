@@ -5,7 +5,7 @@ BLE scanner daemon that publishes findings to an MQTT topic.
 ## Installation
 
 ```bash
-pip install blester
+pip install g2labs-blester
 ```
 
 ## Usage
